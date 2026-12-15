@@ -75,7 +75,7 @@ limite de tokens da ferramenta `Read`. Estratégias que funcionam:
 - Persistência via `localStorage` do navegador
 - **DB_KEY:** `tncv_db` (diferente do TNL para evitar conflito de localStorage)
 - **SENHA_KEY:** `tncv_senha`
-- **SENHA padrão:** `casaverde2026` (TROCAR antes de usar em produção)
+- **SENHA padrão:** definida no JS do site (client-side, visível a qualquer visitante). Trocar e não registrar o valor aqui
 
 ## Identidade visual Casa Verde
 Paleta aplicada em CSS vars no `:root`:
